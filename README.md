@@ -348,6 +348,7 @@ burrppp
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Shubh3155/DSA/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Shubh3155/DSA/tree/master/1201-ugly-number-iii) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/Shubh3155/DSA/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shubh3155/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -363,6 +364,7 @@ burrppp
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Shubh3155/DSA/tree/master/0278-first-bad-version) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/Shubh3155/DSA/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 ## Hash Table
 |  |
